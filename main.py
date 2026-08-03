@@ -16,7 +16,6 @@ class patient(BaseModel):
     is_active : bool
 
 
-
 def load_data():
     with open ("data.json", "r") as f:
         data = json.load(f)
